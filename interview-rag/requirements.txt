@@ -1,0 +1,9 @@
+chromadb>=1.5
+faiss-cpu
+langchain-text-splitters
+numpy
+rank-bm25
+# chromadb's MiniLM embedder breaks with tokenizers 1.0
+tokenizers<1
+# only needed for Claude answers
+anthropic

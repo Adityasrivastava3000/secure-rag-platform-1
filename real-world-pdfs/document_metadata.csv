@@ -1,0 +1,3 @@
+filename,document_id,version,effective_date,status,classification
+NIST.SP.800-53r4.pdf,NIST-SP-800-53,4.0,2015-01-22,Archived,Public
+NIST.SP.800-53r5.pdf,NIST-SP-800-53,5.0,2020-12-10,Active,Public

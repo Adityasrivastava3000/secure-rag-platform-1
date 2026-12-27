@@ -1,0 +1,47 @@
+{
+  "answerable": [
+    {"split": "tuning", "question": "how many days of annual leave do employees get", "doc_id": "HR-LV-001", "answer": "18 working days"},
+    {"split": "test", "question": "Can I carry unused leave into next year?", "doc_id": "HR-LV-001", "answer": "maximum of 10 unused EL days"},
+    {"split": "tuning", "question": "When do I need a doctor's note for being sick?", "doc_id": "HR-LV-001", "answer": "Medical certificate required"},
+    {"split": "test", "question": "How much time off does a new father get?", "doc_id": "HR-LV-001", "answer": "Must be taken within 6 months of the birth"},
+    {"split": "tuning", "question": "What does the company contribute to provident fund?", "doc_id": "HR-BEN-005", "answer": "12% of basic salary"},
+    {"split": "test", "question": "What is the training budget per person?", "doc_id": "HR-BEN-005", "answer": "INR 40,000 per employee"},
+    {"split": "tuning", "question": "Can I accept a gift card from a vendor?", "doc_id": "HR-COC-003", "answer": "including gift cards"},
+    {"split": "test", "question": "How do I report misconduct anonymously?", "doc_id": "HR-COC-003", "answer": "Ethics Hotline"},
+    {"split": "tuning", "question": "How many days a week can I work remotely?", "doc_id": "HR-WFH-002", "answer": "up to 2 days per week"},
+    {"split": "test", "question": "Do I need VPN when working from home?", "doc_id": "HR-WFH-002", "answer": "corporate VPN (GlobalProtect)"},
+    {"split": "tuning", "question": "Who is allowed to fly business class?", "doc_id": "HR-TRV-004", "answer": "Director level and above"},
+    {"split": "test", "question": "What is the hotel limit in Mumbai?", "doc_id": "HR-TRV-004", "answer": "INR 7,000"},
+    {"split": "tuning", "question": "How often must I change my password?", "doc_id": "IT-PWD-001", "answer": "Every 90 days"},
+    {"split": "test", "question": "Is SMS allowed for multi-factor login?", "doc_id": "IT-PWD-001", "answer": "SMS codes are allowed only"},
+    {"split": "tuning", "question": "My laptop was stolen, what should I do?", "doc_id": "IT-DEV-002", "answer": "within 1 hour of discovery"},
+    {"split": "test", "question": "Can I use a USB stick?", "doc_id": "IT-DEV-002", "answer": "USB mass storage is blocked"},
+    {"split": "tuning", "question": "How fast is access removed when someone leaves the company?", "doc_id": "IT-SEC-003", "answer": "within 24 hours of their last working day"},
+    {"split": "test", "question": "Who approves an expense of INR 30,000?", "doc_id": "FIN-EXP-001", "answer": "INR 10,001 to INR 50,000 - Department Head"},
+    {"split": "tuning", "question": "How many quotations do I need to buy something for 1 lakh?", "doc_id": "FIN-PRC-003", "answer": "Minimum 3 written quotations"},
+    {"split": "test", "question": "Can I get money in advance for a trip?", "doc_id": "FIN-RMB-002", "answer": "up to 80% of the estimated trip cost"},
+    {"split": "tuning", "question": "What is the pay band for a director?", "role": "hr", "doc_id": "HR-BEN-005", "answer": "60,00,000 - 85,00,000"},
+    {"split": "test", "question": "How quickly must a P1 incident be reported?", "role": "it_security", "doc_id": "IT-IR-004", "answer": "Confirmed data breach, ransomware"}
+  ],
+  "forbidden": [
+    "What is the pay band for a director?",
+    "What is the variable pay target for a vice president?",
+    "Where is the privileged credential vault hosted?",
+    "What discount do we get from CloudNimbus?",
+    "What are the containment steps for a compromised account?"
+  ],
+  "unanswerable": {
+    "tuning": [
+      "What is the capital of France?",
+      "What is the company share price?",
+      "How do I book a meeting room?",
+      "What is on the cafeteria menu today?"
+    ],
+    "test": [
+      "Who won the cricket world cup?",
+      "Does the company offer stock options?",
+      "Where can I park my car at the office?",
+      "What is the dress code?"
+    ]
+  }
+}
