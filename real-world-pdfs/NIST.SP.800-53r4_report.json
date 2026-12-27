@@ -1,0 +1,16 @@
+{
+  "source": "NIST.SP.800-53r4.pdf",
+  "size_mb": 5.3,
+  "pages": 463,
+  "characters": 1526655,
+  "words": 192903,
+  "bookmarks": 355,
+  "nearly_empty_pages": [],
+  "repeated_lines": [
+    "and Organizations",
+    "Special Publication 800-53 Revision 4  Security and Privacy Controls for Federal Information Systems",
+    "________________________________________________________________________________________________",
+    "Priority and Baseline Allocation:",
+    "Control Enhancements:"
+  ]
+}

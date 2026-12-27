@@ -1,0 +1,16 @@
+{
+  "source": "NIST.SP.800-53r5.pdf",
+  "size_mb": 6.07,
+  "pages": 492,
+  "characters": 1564946,
+  "words": 198744,
+  "bookmarks": 358,
+  "nearly_empty_pages": [],
+  "repeated_lines": [
+    "NIST SP 800-53, REV. 5  SECURITY AND PRIVACY CONTROLS FOR INFORMATION SYSTEMS AND ORGANIZATIONS",
+    "This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-53r5",
+    "_________________________________________________________________________________________________",
+    "Related Controls:  None.",
+    "Control Enhancements:"
+  ]
+}
